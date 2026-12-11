@@ -1,19 +1,15 @@
 {
  "version": 2,
- "updated_at": "2026-12-10T01:01:11+00:00",
- "as_of": "2026-12-09",
+ "updated_at": "2026-12-11T03:42:36+00:00",
+ "as_of": "2026-12-10",
  "state": {
   "level": 3,
   "label": "大跌",
   "reasons": [
-   "台股距 60 日高點 -22.5%"
+   "台股距 60 日高點 -22.0%"
   ]
  },
  "state_history": [
-  {
-   "date": "2026-06-02",
-   "level": 0
-  },
   {
    "date": "2026-06-03",
    "level": 0
@@ -529,74 +525,78 @@
   {
    "date": "2026-12-09",
    "level": 3
+  },
+  {
+   "date": "2026-12-10",
+   "level": 3
   }
  ],
  "summary": [
-  "台股距 60 日高點 -22.5%，今日 -0.9%，權值股僅 0% 站上月線",
-  "費半本週 -4.1%、NASDAQ -2.5%，VIX 20.7",
-  "成長類本週 -6.9%，高股息 -3.0%，高股息相對抗跌"
+  "台股距 60 日高點 -22.0%，今日 +0.6%，權值股僅 7% 站上月線",
+  "費半本週 -12.1%、NASDAQ -5.8%，VIX 26.2",
+  "成長類本週 -8.9%，高股息 -2.8%，高股息相對抗跌"
  ],
  "taiex": {
-  "close": 38633.29,
-  "day": -0.0088,
-  "week": -0.0635,
-  "dd60": -0.2246
+  "close": 38880.12,
+  "day": 0.0064,
+  "week": -0.0752,
+  "dd60": -0.2196
  },
- "breadth_above_ma20": 0.0,
+ "breadth_above_ma20": 6.7,
  "global": [
   {
    "key": "SOX",
    "label": "費半",
    "unit": "pct",
-   "date": "2026-12-09",
-   "value": 9228.1445,
-   "day": 0.0329,
-   "week": -0.0414
+   "date": "2026-12-10",
+   "value": 8794.9453,
+   "day": -0.0469,
+   "week": -0.1207
   },
   {
    "key": "NASDAQ",
    "label": "NASDAQ",
    "unit": "pct",
-   "date": "2026-12-09",
-   "value": 24063.3828,
-   "day": 0.0016,
-   "week": -0.0253
+   "date": "2026-12-10",
+   "value": 23334.3398,
+   "day": -0.0303,
+   "week": -0.0581
   },
   {
    "key": "SP500",
    "label": "S&P 500",
    "unit": "pct",
-   "date": "2026-12-09",
-   "value": 7258.0698,
-   "day": 0.0001,
-   "week": -0.0193
+   "date": "2026-12-10",
+   "value": 7046.5698,
+   "day": -0.0291,
+   "week": -0.0485
   },
   {
    "key": "VIX",
    "label": "VIX",
    "unit": "level",
-   "date": "2026-12-09",
-   "value": 20.73,
-   "day": -1.1,
-   "week": 2.35
+   "date": "2026-12-10",
+   "value": 26.23,
+   "day": 5.5,
+   "week": 7.77
   },
   {
    "key": "US10Y",
    "label": "美債 10Y",
    "unit": "yield",
-   "date": "2026-12-09",
-   "value": 4.937,
-   "day": -0.067,
-   "week": -0.139
+   "date": "2026-12-10",
+   "value": 4.929,
+   "day": -0.008,
+   "week": -0.147
   },
   {
    "key": "USDTWD",
    "label": "美元／台幣",
    "unit": "fx",
-   "date": "2026-12-10",
-   "value": 32.998,
-   "day": 0.0011,
-   "week": 0.0011
+   "date": "2026-12-11",
+   "value": 33.068,
+   "day": 0.0021,
+   "week": 0.0046
   }
  ],
  "holdings": [
@@ -604,28 +604,28 @@
    "code": "009816",
    "name": "凱基台灣TOP50",
    "category": "growth",
-   "date": "2026-12-09",
-   "close": 13.31,
-   "day": -0.0119,
-   "week": -0.0673,
-   "month": -0.1031,
-   "dd60": -0.2198,
+   "date": "2026-12-10",
+   "close": 13.42,
+   "day": 0.0083,
+   "week": -0.0758,
+   "month": -0.1257,
+   "dd60": -0.2134,
    "corr_taiex": 0.9886,
-   "corr_sox_prev": 0.5748,
+   "corr_sox_prev": 0.5768,
    "dividends": []
   },
   {
    "code": "00981A",
    "name": "主動統一台股增長",
    "category": "growth",
-   "date": "2026-12-09",
-   "close": 21.06,
-   "day": -0.0168,
-   "week": -0.0803,
-   "month": -0.1323,
-   "dd60": -0.355,
-   "corr_taiex": 0.9444,
-   "corr_sox_prev": 0.4533,
+   "date": "2026-12-10",
+   "close": 21.58,
+   "day": 0.0247,
+   "week": -0.1064,
+   "month": -0.148,
+   "dd60": -0.3391,
+   "corr_taiex": 0.944,
+   "corr_sox_prev": 0.4584,
    "dividends": [
     {
      "ex_date": "2026-03-17",
@@ -645,14 +645,14 @@
    "code": "00400A",
    "name": "主動國泰動能高息",
    "category": "growth",
-   "date": "2026-12-09",
-   "close": 10.95,
-   "day": -0.0099,
-   "week": -0.0598,
-   "month": -0.1192,
-   "dd60": -0.3256,
-   "corr_taiex": 0.945,
-   "corr_sox_prev": 0.4626,
+   "date": "2026-12-10",
+   "close": 11.21,
+   "day": 0.0237,
+   "week": -0.0851,
+   "month": -0.1323,
+   "dd60": -0.3096,
+   "corr_taiex": 0.9442,
+   "corr_sox_prev": 0.4682,
    "dividends": [
     {
      "ex_date": "2026-07-09",
@@ -684,14 +684,14 @@
    "code": "00878",
    "name": "國泰永續高股息",
    "category": "dividend",
-   "date": "2026-12-09",
-   "close": 28.2,
-   "day": -0.0105,
-   "week": -0.0454,
-   "month": -0.1098,
-   "dd60": -0.1773,
-   "corr_taiex": 0.8894,
-   "corr_sox_prev": 0.5473,
+   "date": "2026-12-10",
+   "close": 28.45,
+   "day": 0.0089,
+   "week": -0.0443,
+   "month": -0.1167,
+   "dd60": -0.17,
+   "corr_taiex": 0.8899,
+   "corr_sox_prev": 0.5499,
    "dividends": [
     {
      "ex_date": "2023-11-16",
@@ -751,14 +751,14 @@
    "code": "00900",
    "name": "富邦特選高股息30",
    "category": "dividend",
-   "date": "2026-12-09",
-   "close": 16.64,
-   "day": -0.0048,
-   "week": -0.0189,
-   "month": -0.0884,
-   "dd60": -0.1624,
-   "corr_taiex": 0.8577,
-   "corr_sox_prev": 0.5276,
+   "date": "2026-12-10",
+   "close": 16.85,
+   "day": 0.0126,
+   "week": -0.0169,
+   "month": -0.0918,
+   "dd60": -0.1519,
+   "corr_taiex": 0.857,
+   "corr_sox_prev": 0.5338,
    "dividends": [
     {
      "ex_date": "2023-11-16",
@@ -882,14 +882,14 @@
    "code": "00940",
    "name": "元大台灣價值高息",
    "category": "dividend",
-   "date": "2026-12-09",
-   "close": 11.18,
-   "day": -0.0089,
-   "week": -0.0261,
-   "month": -0.0783,
-   "dd60": -0.1677,
-   "corr_taiex": 0.9251,
-   "corr_sox_prev": 0.4747,
+   "date": "2026-12-10",
+   "close": 11.27,
+   "day": 0.0135,
+   "week": -0.024,
+   "month": -0.0833,
+   "dd60": -0.1565,
+   "corr_taiex": 0.9242,
+   "corr_sox_prev": 0.4816,
    "dividends": [
     {
      "ex_date": "2024-07-11",
@@ -1006,13 +1006,17 @@
     {
      "ex_date": "2026-11-10",
      "amount": 0.06
+    },
+    {
+     "ex_date": "2026-12-10",
+     "amount": 0.06
     }
    ]
   }
  ],
  "category_week": {
-  "growth": -0.0691,
-  "dividend": -0.0301
+  "growth": -0.0891,
+  "dividend": -0.0284
  },
  "rules": {
   "drawdown_window": 60,
